@@ -1,0 +1,12 @@
+downloads/
+.DS_Store
+bin/
+*.prg
+*.iq
+docs/garmin-reference/
+sdk/
+secrets/
+*.key
+app/source/Secrets.mc
+build/
+captures/
